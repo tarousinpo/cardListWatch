@@ -2,11 +2,11 @@
   {
     "key": "union_arena",
     "label": "Union Arena",
-    "latest_code": "UA58BT",
-    "latest_name": "D.Gray-man【UA58BT】",
+    "latest_code": "UA59BT",
+    "latest_name": "ウマ娘 プリティーダービー【UA59BT】",
     "new_codes": [
-      "UA58BT",
-      "EX18BT"
+      "UA59BT",
+      "UA59ST"
     ],
     "known_codes": [
       "UA01BT",
@@ -122,11 +122,13 @@
       "UA57BT",
       "EX17BT",
       "UA58BT",
-      "EX18BT"
+      "EX18BT",
+      "UA59BT",
+      "UA59ST"
     ],
     "source_url": "https://www.unionarena-tcg.com/jp/cardlist/",
-    "checked_at": "2026-12-03T10:22:44.014Z",
-    "changed_at": "2026-11-20T13:12:53.409Z",
+    "checked_at": "2026-12-04T07:11:09.585Z",
+    "changed_at": "2026-12-04T07:11:09.585Z",
     "fetch_error": null
   },
   {
@@ -206,7 +208,7 @@
       "OP-18"
     ],
     "source_url": "https://www.onepiece-cardgame.com/cardlist/",
-    "checked_at": "2026-12-03T10:22:44.014Z",
+    "checked_at": "2026-12-04T07:11:09.585Z",
     "changed_at": "2026-11-13T09:57:05.742Z",
     "fetch_error": null
   },
@@ -227,7 +229,7 @@
       "GD-06"
     ],
     "source_url": "https://www.gundam-gcg.com/jp/cards/",
-    "checked_at": "2026-12-03T10:22:44.014Z",
+    "checked_at": "2026-12-04T07:11:09.585Z",
     "changed_at": "2026-10-16T09:48:45.692Z",
     "fetch_error": null
   }
